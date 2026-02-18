@@ -46,7 +46,7 @@ the Parrot debugger, and the C<debug> ops.
 #endif
 
 /* Length of command line buffers */
-#define DEBUG_CMD_BUFFER_LENGTH 255
+#define DEBUG_CMD_BUFFER_LENGTH 254
 
 /* Easier register access */
 #define IREG(i) REG_INT(interp, (i))

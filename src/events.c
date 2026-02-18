@@ -153,7 +153,7 @@ Parrot_cx_add_handler(PARROT_INTERP, ARGIN(PMC *handler))
     STRING * const add_handler = CONST_STRING(interp, "add_handler");
     if (!interp->scheduler)
         Parrot_ex_throw_from_c_noargs(interp, EXCEPTION_INVALID_OPERATION,
-            "Scheduler was not initialized for this interpreter");
+            "Scheduler was not initialized for this Interpreter");
 
     Parrot_pcc_invoke_method_from_c_args(interp, interp->scheduler, add_handler, "P->", handler);
 }
